@@ -295,6 +295,8 @@
 | 285  | [基于SpringBoot+Vue3体育运动训练与成绩管理系统带ai对话(源代码+数据库)](https://github.com/giteecode/sportsTraining) | https://github.com/giteecode/sportsTraining                  |
 | 286  | [基于SpringBoot+Vue3会议室预定系统(源代码+数据库)](https://github.com/giteecode/mettingManage2) | https://github.com/giteecode/mettingManage2                  |
 | 287  | [基于SpringBoot+Vue3医院预约挂号系统(源代码+数据库+17000字论文+答辩ppt)](https://github.com/giteecode/hospitalRegistration2) | https://github.com/giteecode/hospitalRegistration2           |
+| 288  | [基于SpringBoot+Vue3宠物店管理系统(源代码+数据库+2万字论文+开题+任务书)](https://github.com/giteecode/petShop4) | https://github.com/giteecode/petShop4                        |
+| 289  | [基于SpringBoot+Vue3中国乡土特色化建筑管理系统带ai聊天(源代码+数据库)](https://github.com/giteecode/constructionManage) | https://github.com/giteecode/constructionManage              |
 | 601  | [ssm 汽车租赁管理系统](https://github.com/giteecode/carRental-public) | https://github.com/giteecode/carRental-public                |
 | 602  | [ssm 教务管理系统](E:/\educationProject\教务管理系统\oa.zip) |                                                              |
 | 603  | [ssm在线测试与文章管理系统](https://github.com/giteecode/pms-public) | https://github.com/giteecode/pms-public                      |
